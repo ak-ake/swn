@@ -2,6 +2,8 @@
 using namespace std;
 
 int main() {
-    cout << "Hello World!";
+    int age = 15;
+    cout << "Hello World!\n";
+    cout << "I'm learning c++";
     return 0;
 }
